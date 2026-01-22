@@ -1,4 +1,4 @@
-##JavaScript Practice Tasks
+- ##JavaScript Practice Tasks
 
 This repository contains JavaScript practice tasks covering core fundamentals, ES6 concepts, DOM manipulation, and array operations.
 These tasks are suitable for beginner to intermediate JavaScript learners.
