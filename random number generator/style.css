@@ -1,0 +1,12 @@
+body{
+    font-family: monospace;
+    text-align: center;
+}
+#myBtn{
+    font-size: 3em;
+    padding: 5px 24px;
+    border-radius: 5px;
+}
+.myLabels {
+    font-size: 3em;
+}

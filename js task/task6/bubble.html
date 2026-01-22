@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+  <body>
+    <div id="parent" style="padding: 20px; background-color: lightblue;">
+        Parent Div
+        <button id="child" style="margin: 10px;">Click Me!</button>
+      </div>
+  
+
+    <script>
+      // What is event bubbling in JavaScript?
+      // when an event triggered on a child element bubbles up to its parent and ancestor elements.
+      document.getElementById('child').addEventListener('click', function(event) {
+        console.log('Child button clicked');
+        event.stopPropagation(); // stop this propagation
+      });
+
+      document.getElementById('parent').addEventListener('click', function(event) {
+        console.log('Parent div clicked');
+      });
+    </script>
+  </body>
+</html>

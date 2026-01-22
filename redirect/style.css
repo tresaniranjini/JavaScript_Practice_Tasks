@@ -1,0 +1,30 @@
+body{
+    margin: 0px;
+}
+main{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+h1{
+    text-align:center;
+}
+.navigation ul{
+    list-style-type: none;
+    background-color: rgb(150, 150, 167);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navigation a{
+    color: azure;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    padding: 15px;
+}
+.navigation a:hover{
+    background-color: rgb(24, 24, 97);
+}
+.navigation li{
+    float: right;
+}

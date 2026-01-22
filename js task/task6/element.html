@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessing HTML Elements</title>
+</head>
+<body>
+    <div id="parentId">
+        <h2 class="myClass">Header 1</h2>
+        <h2 class="myClass">Header 2</h2>
+        <div class="myClass">Child Div</div>
+    </div>
+    <div>
+        <p class="myClass">Paragraph 1</p>
+        <p>Paragraph 2</p>
+    </div>
+
+    <script>
+        // What are the different ways an HTML element can be accessed in JavaScript?
+
+        // Access by ID
+        const elementById = document.getElementById('parentId');
+        console.log('Element by ID:', elementById);
+
+        // Access by class name
+        const elementsByClassName = document.getElementsByClassName('myClass');
+        console.log('Elements by Class Name:', elementsByClassName);
+
+        // Access by tag name
+        const elementsByTagName = document.getElementsByTagName('h2');
+        console.log('Elements by Tag Name:', elementsByTagName);
+
+        // Access by CSS selector (first match)
+        const elementByQuerySelector = document.querySelector('.myClass');
+        console.log('Element by Query Selector:', elementByQuerySelector);
+
+        // Access by CSS selector (all matches)
+        const elementsByQuerySelectorAll = document.querySelectorAll('.myClass');
+        console.log('Elements by Query Selector All:', elementsByQuerySelectorAll);
+
+        // Access child nodes
+        const childNodes = elementById.childNodes;
+        console.log('Child Nodes:', childNodes);
+
+        // Access first child and last child
+        const firstChild = elementById.firstChild;
+        const lastChild = elementById.lastChild;
+        console.log('First Child:', firstChild);
+        console.log('Last Child:', lastChild);
+
+        // Access parent node
+        const parentNode = elementByQuerySelector.parentNode;
+        console.log('Parent Node:', parentNode);
+    </script>
+</body>
+</html>
